@@ -2,8 +2,9 @@
 name: Epic
 about: Track a major initiative consisting of multiple related issues
 title: "[Epic] "
-labels: needs-triage
+labels: ''
 assignees: ''
+type: Epic
 ---
 
 ## Overview
